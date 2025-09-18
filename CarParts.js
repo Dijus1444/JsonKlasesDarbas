@@ -1,0 +1,1 @@
+module.exports = ["lights","radiator","gearbox","engine"];
